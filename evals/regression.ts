@@ -1,0 +1,6 @@
+export const regressionData = [
+  {
+    input: "Analyzing Liverpool's tactical evolution from the 1970s-80s dominance under Bob Paisley to their 2005 Champions League victory under Rafa Benitez, how did the club's playing philosophy and squad composition change to adapt to different eras of European football?",
+    expected: "Liverpool's tactical evolution showed remarkable adaptation across eras. Under Bob Paisley (1970s-80s), they employed a possession-based, patient approach with legendary players like Dalglish, Souness, and Hansen, dominating through technical superiority and team cohesion. By 2005 under Benitez, football had become more athletically demanding and tactically complex. Liverpool adapted with a more defensive, counter-attacking style, utilizing players like Gerrard's energy and Carra's defensive solidity. The 2005 team was less technically gifted than the 1980s sides but showed greater tactical flexibility and mental resilience, exemplified by the Istanbul comeback. This evolution reflected football's shift from technical dominance to physical intensity and tactical sophistication.",
+  },
+];

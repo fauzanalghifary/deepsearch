@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1739441164070,
+      "tag": "0000_magical_the_leader",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1754823639129,
+      "tag": "0001_lame_zeigeist",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1755015557513,
+      "tag": "0002_previous_omega_red",
+      "breakpoints": true
+    }
+  ]
+}
